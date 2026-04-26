@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# Snapshots and results
+snapshots/
+benchmark_results.json
+gpqa_results.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
